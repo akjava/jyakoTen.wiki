@@ -2,6 +2,10 @@
 シリーズとバージョンが違うと、スコアが変わるので注意してください。なお、fasterwhisperおよびjyakoTenシステムとの相性なので、高スコアが高品質というわけではありません。
 目安、および同じ音声セットで設定を変えての比較に役立ててください。
 
+ITA音声の品質の比較には適していません。
+
+その音声を使って、TTSを作成時にオリジナルと、どこまで近づいたか比較したり、RVCでボイスチェンジ時に、どのぐらい影響が出たのかの目安に。
+
 ## ITA 324 Recitation
 ### [SpeedSpeech-JA-2022 (ITA04)](https://ast-astrec.nict.go.jp/release/speedspeech_ja_2022/download.html)
 私の知る限りの最高品質の音声 [クリエイティブ・コモンズ表示-非営利4.0国際パブリック・ライセンス](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)
