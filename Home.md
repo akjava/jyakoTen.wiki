@@ -17,11 +17,18 @@
 定説通り、epoch 20前後にピーク 40khz化の効果は見当たらない
 | スコア | jyakoTen-Ver | software |model | type | beam | vad | コメント
 | ----  | ---- | ---- | ----| ---- |  ---- | ---- |   ---- |  
-|  318.634 | 0.107| faster-whisper | large-v3 | float32 |  10 | yes | Epoch 05 40khz batch08 rmvpe index無 | 
+| 318.634 | 0.107| faster-whisper | large-v3 | float32 |  10 | yes | Epoch 05 40khz batch08 rmvpe index無 | 
 | 318.439 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 10  40khz batch08 rmvpe index無 | 
 | 318.494 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 15  40khz batch08 rmvpe index無 | 
 | 319.426 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 20  40khz batch08 rmvpe index無 | 
 | 319.095 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 25  40khz batch08 rmvpe index無 | 
 | 319.060 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 30  40khz batch08 rmvpe index無 | 
+
+Index有りだと、大幅に落ちる
+| スコア | jyakoTen-Ver | software |model | type | beam | vad | コメント
+| ----  | ---- | ---- | ----| ---- |  ---- | ---- |   ---- |  
+| 313.214 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 20  40khz batch08 rmvpe index有 | 
+| 313.734 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 25  40khz batch08 rmvpe index有 | 
+| 313.666 | 0.107 | faster-whisper | large-v3 | float32|  10 | yes |  Epoch 30  40khz batch08 rmvpe index有 | 
 
 
